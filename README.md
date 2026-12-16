@@ -4,6 +4,14 @@ Bu proje, Python programlama dili ve OpenCV kütüphanesi kullanılarak gelişti
 
 ---
 
+## 🎬 Uygulama Tanıtım Videosu
+
+Uygulamanın arayüzünü ve özelliklerinin kullanımını gösteren tanıtım videosuna aşağıdaki bağlantıdan ulaşabilirsiniz.
+
+[▶️ Fotoğraf Düzenleme Stüdyosu – Tanıtım Videosu](demo/uygulama_tanitim.mp4)
+
+---
+
 ## 🛠️ Teknik Özellikler
 
 - **Programlama Dili:** Python 3.11
@@ -34,12 +42,20 @@ Bu proje, Python programlama dili ve OpenCV kütüphanesi kullanılarak gelişti
 ## 📂 Proje Yapısı ve Modüller
 
 ```text
-foto-filtre-studyo/
+foto_filtre_studyo/
 │
-├── app.py          # Streamlit uygulaması ve görüntü işleme işlemleri
-├── README.md       # Proje açıklaması ve kullanım rehberi
-├── .gitignore      # Git tarafından takip edilmeyecek dosyalar
-└── .venv/          # Python sanal ortamı (GitHub'a yüklenmez)
+├── app.py
+├── README.md
+├── .gitignore
+├── resim.jpg
+│
+├── notebooks/
+│   └── yontemler.ipynb
+│
+├── demo/
+│   └── uygulama_tanitim.mp4
+│
+└── .venv/
 ```
 
 ### 1. app.py (Uygulamanın Ana Dosyası)
@@ -56,40 +72,4 @@ Matplotlib kullanılarak görüntü histogramları oluşturulur. Histogram eşit
 
 ### 4. Webcam ve Toplu İşlem
 
-Streamlit-WebRTC aracılığıyla canlı kamera görüntüsü üzerinde filtreleme yapılır. Toplu işlem özelliği ile birden fazla fotoğrafa düzenleme uygulanabilir.
-
----
-
-## 🚀 Nasıl Çalıştırılır?
-
-Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin.
-
-**1. Projeyi bilgisayarınıza indirin:**
-
-```bash
-git clone https://github.com/hazallguc/foto-filtre-studyo.git
-```
-
-**2. Proje klasörüne girin:**
-
-```bash
-cd foto-filtre-studyo
-```
-
-**3. Gerekli kütüphaneleri yükleyin:**
-
-```bash
-pip install streamlit opencv-python numpy matplotlib pillow streamlit-cropper streamlit-webrtc av
-```
-
-**4. Uygulamayı başlatın:**
-
-```bash
-python -m streamlit run app.py
-```
-
-Uygulama tarayıcıda açıldığında fotoğraf yükleyerek düzenleme işlemlerine başlayabilirsiniz.
-
----
-
-*Bu proje, görüntü işleme tekniklerini ve Python programlama becerilerini uygulamalı olarak geliştirmek amacıyla akademik çalışma kapsamında hazırlanmıştır.*
+Streamlit-WebRTC aracılığıyla canlı kamera görünt
