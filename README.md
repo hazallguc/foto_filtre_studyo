@@ -72,4 +72,44 @@ Matplotlib kullanılarak görüntü histogramları oluşturulur. Histogram eşit
 
 ### 4. Webcam ve Toplu İşlem
 
-Streamlit-WebRTC aracılığıyla canlı kamera görünt
+Streamlit-WebRTC aracılığıyla canlı kamera görüntüsü üzerinde filtreleme yapılır. Toplu işlem özelliği ile birden fazla fotoğrafa düzenleme uygulanabilir.
+
+### 5. Jupyter Notebook
+
+`notebooks/yontemler.ipynb` dosyasında görüntü işleme yöntemleri ayrı ayrı uygulanmış ve sonuçları incelenmiştir.
+
+---
+
+## 🚀 Nasıl Çalıştırılır?
+
+Projeyi bilgisayarınıza indirmek için aşağıdaki adımları izleyin.
+
+**1. Projeyi bilgisayarınıza indirin:**
+
+```bash
+git clone https://github.com/hazallguc/foto_filtre_studyo.git
+```
+
+**2. Proje klasörüne girin:**
+
+```bash
+cd foto_filtre_studyo
+```
+
+**3. Gerekli kütüphaneleri yükleyin:**
+
+```bash
+pip install streamlit opencv-python numpy matplotlib pillow streamlit-cropper streamlit-webrtc av
+```
+
+**4. Uygulamayı başlatın:**
+
+```bash
+python -m streamlit run app.py
+```
+
+Uygulama tarayıcıda açıldığında fotoğraf yükleyerek düzenleme işlemlerine başlayabilirsiniz.
+
+---
+
+*Bu proje, görüntü işleme tekniklerini ve Python programlama becerilerini uygulamalı olarak geliştirmek amacıyla akademik çalışma kapsamında hazırlanmıştır.*
